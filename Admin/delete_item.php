@@ -2,7 +2,7 @@
 include 'db_connection.php';
 
 if (isset($_GET['id'])) {
-    $itemId = $_GET['id'];
+    $itemId = (int)$_GET['id'];
 
     $sql = "DELETE FROM menuitem WHERE itemId='$itemId'";
 
